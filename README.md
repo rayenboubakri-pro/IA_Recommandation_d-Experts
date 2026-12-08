@@ -244,11 +244,3 @@ Choisissez le nombre de résultats (5 à 20) puis cliquez sur **Lancer la recher
 ## 👤 Auteur
 
 **Rayen Boubakri** — Étudiant ingénieur à ESPRIT
-
-Stage d'immersion chez **DOWOK Consulting**, encadré par **Mme Oumayma Anizi**.
-
----
-
-## 📄 Licence
-
-À définir (par exemple MIT). Vérifiez avec DOWOK Consulting que la publication du code est autorisée.
