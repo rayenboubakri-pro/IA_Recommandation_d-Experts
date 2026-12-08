@@ -125,6 +125,12 @@ innolink/
 ├── assets/
 │   ├── back.jpg
 │   └── innolink.png
+├── import.png              # Captures d'écran utilisées dans ce README
+├── extraction.png
+├── carte tsne.png
+├── nlp IA.png
+├── Résultats moteur de recerche.png
+├── Dashboard.png
 ├── requirements.txt
 └── README.md
 ```
@@ -197,15 +203,23 @@ Choisissez le nombre de résultats (5 à 20) puis cliquez sur **Lancer la recher
 
 ## 📸 Captures d'écran
 
-> Placez vos images dans un dossier `docs/screenshots/`.
+### Import de CV
+![Import de CV](import.png)
 
-| Extraction de CV | Carte des experts (t-SNE) |
-|---|---|
-| ![Extraction](docs/screenshots/extraction.png) | ![Classification](docs/screenshots/classification.png) |
+### Extraction des informations
+![Extraction](extraction.png)
 
-| Moteur de recommandation | Dashboard |
-|---|---|
-| ![Recommandation](docs/screenshots/recommandation.png) | ![Dashboard](docs/screenshots/dashboard.png) |
+### Carte des experts par spécialité (t-SNE)
+![Carte t-SNE](carte%20tsne.png)
+
+### Moteur de recherche IA (NLP)
+![Moteur de recherche IA](nlp%20IA.png)
+
+### Résultats du moteur de recherche
+![Résultats du moteur de recherche](R%C3%A9sultats%20moteur%20de%20recerche.png)
+
+### Dashboard
+![Dashboard](Dashboard.png)
 
 ---
 
@@ -231,6 +245,10 @@ Choisissez le nombre de résultats (5 à 20) puis cliquez sur **Lancer la recher
 
 **Rayen Boubakri** — Étudiant ingénieur à ESPRIT
 
+Stage d'immersion chez **DOWOK Consulting**, encadré par **Mme Oumayma Anizi**.
 
+---
 
+## 📄 Licence
 
+À définir (par exemple MIT). Vérifiez avec DOWOK Consulting que la publication du code est autorisée.
